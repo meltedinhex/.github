@@ -11,6 +11,7 @@ tooling, and open detection content — alongside write-ups at
 | Project | What it is |
 |---|---|
 | [**analyst-ai-pack**](https://github.com/meltedinhex/analyst-ai-pack) | An open agent-skills library — 118 curated, runnable skills for malware analysis, reverse engineering, and threat hunting, each mapped to MITRE ATT&CK, D3FEND, and CAR. |
+| [**extension-attack**](https://github.com/meltedinhex/extension-attack) | Browser-extension tradecraft taxonomy — 80 active/proposed techniques across 10 tactics, cited public examples, and an [interactive matrix](https://meltedinhex.com/extension-attack/). |
 | [**detections**](https://github.com/meltedinhex/detections) | Open detection coverage (YARA, Sigma, KQL) and IOCs for malware campaigns analyzed on the blog. |
 | [**meltedinhex.github.io**](https://github.com/meltedinhex/meltedinhex.github.io) | Source for the [meltedinhex.com](https://meltedinhex.com/) blog. |
 
